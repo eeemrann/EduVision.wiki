@@ -19,7 +19,7 @@
 
 **Date:** May 7, 2025
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [Revision History](#revision-history)
 - [1. Introduction](#1-introduction)
@@ -69,7 +69,7 @@
     - [Appendix B: Analysis Models](https://github.com/eeemrann/EduVision/wiki/6.-Other-Requirements#appendix-b-analysis-models)
     - [Appendix C: To Be Determined List](https://github.com/eeemrann/EduVision/wiki/6.-Other-Requirements#appendix-b-analysis-models)
 
-## Revision History
+## 📑 Revision History
 
 | Name | Date | Reason For Changes | Version |
 |------|------|-------------------|---------|
