@@ -59,7 +59,7 @@
   - [5.4 Software Quality Attributes](#54-software-quality-attributes)
   - [5.5 Business Rules](#55-business-rules)
 - [6. Other Requirements](https://github.com/eeemrann/EduVision/wiki/6.-Other-Requirements)
-  - [6.1 Data Privacy](https://github.com/eeemrann/EduVision.wiki.git#61-data-privacy)
+  - [6.1 Data Privacy](https://github.com/eeemrann/EduVision.wiki/#61-data-privacy)
   - [6.2 Personalization and Adaptive Learning](https://github.com/eeemrann/EduVision.wiki.git#62-personalization-and-adaptive-learning)
   - [6.3 Analytics and Reporting](https://github.com/eeemrann/EduVision.wiki.git#63-analytics-and-reporting)
   - [6.4 Content Management](https://github.com/eeemrann/EduVision.wiki.git#64-content-management)
