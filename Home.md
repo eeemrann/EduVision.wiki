@@ -66,8 +66,8 @@
   - [6.5 Internationalization (i18n) and Accessibility](https://github.com/eeemrann/EduVision/wiki/6.-Other-Requirements#65-internationalization-i18n-and-accessibility)
   - [6.6 Disaster Recovery](https://github.com/eeemrann/EduVision/wiki/6.-Other-Requirements#66-disaster-recovery)
     - [Appendix A: Glossary](https://github.com/eeemrann/EduVision/wiki/6.-Other-Requirements#appendix-a-glossary)
-    - [Appendix B: Analysis Models](https://github.com/eeemrann/EduVision/wiki/6.-Other-Requirements/#appendix-a-glossary)
-    - [Appendix C: To Be Determined List](https://github.com/eeemrann/EduVision/wiki/6.-Other-Requirements/#appendix-a-glossary)
+    - [Appendix B: Analysis Models](https://github.com/eeemrann/EduVision/wiki/6.-Other-Requirements#appendix-b-analysis-models)
+    - [Appendix C: To Be Determined List](https://github.com/eeemrann/EduVision/wiki/6.-Other-Requirements#appendix-b-analysis-models)
 
 ## Revision History
 
