@@ -1,40 +1,78 @@
-# Software Requirements Specification (SRS)
+# 📘 EduVision - Software Requirements Specification
 
-## 📘 Overview
+> *AI-powered web-based application for transforming academic materials into structured study aids*
 
-This page contains the Software Requirements Specification (SRS) for the **EduVision** platform — an AI-powered web-based application designed to assist students in transforming academic materials into structured study aids.
+***
 
-The document outlines all functional and non-functional requirements needed for designing, developing, validating, and deploying the system.
 
-## 🧾 Document Details
+**Version:** 1.0
 
-- **Project Name:** EduVision
-- **Version:** 1.0
-- **Prepared By:** 
-Anas Wasik - 2252421010 
-Faiza Tashmeah - 2252421042
-Md. Rajaya Rabby Ador - 2252421100
-Mahdi Hasan Emran - 2252421112
-Ariyana Rubaiya Chowdhury - 2252421116
-- **Institution:** Bangladesh University of Professionals
-- **Date:** May 7, 2025
+**Prepared By:** 
 
-## 📄 Download the SRS Document
+*  Anas Wasik - 2252421010 
+*  Faiza Tashmeah - 2252421042
+*  Md. Rajaya Rabby Ador - 2252421100
+*  Mahdi Hasan Emran - 2252421112
+*  Ariyana Rubaiya Chowdhury - 2252421116
 
-You can download the full SRS document from the link below:
+**Institution:** Bangladesh University of Professionals
 
-👉 [**Download SRS[1]finalChecked.doc**](https://github.com/yourusername/reponame/blob/main/SRS%5B1%5DfinalChecked.doc)
+**Date:** May 7, 2025
 
-> **Note:** Be sure to upload `SRS[1]finalChecked.doc` to your repository before this link will work.
+## Table of Contents
 
-## 📌 How to Contribute
+- [Revision History](#revision-history)
+- [1. Introduction](#1-introduction)
+  - [1.1 Purpose](#11-purpose)
+  - [1.2 Document Conventions](#12-document-conventions)
+  - [1.3 Intended Audience and Reading Suggestions](#13-intended-audience-and-reading-suggestions)
+  - [1.4 Product Scope](#14-product-scope)
+  - [1.5 References](#15-references)
+- [2. Overall Description](#2-overall-description)
+  - [2.1 Product Perspective](#21-product-perspective)
+  - [2.2 Product Functions](#22-product-functions)
+  - [2.3 User Classes and Characteristics](#23-user-classes-and-characteristics)
+  - [2.4 Operating Environment](#24-operating-environment)
+  - [2.5 Design and Implementation Constraints](#25-design-and-implementation-constraints)
+  - [2.6 User Documentation](#26-user-documentation)
+  - [2.7 Assumptions and Dependencies](#27-assumptions-and-dependencies)
+- [3. External Interface Requirements](#3-external-interface-requirements)
+  - [3.1 User Interfaces](#31-user-interfaces)
+  - [3.2 Hardware Interfaces](#32-hardware-interfaces)
+  - [3.3 Software Interfaces](#33-software-interfaces)
+  - [3.4 Communications Interfaces](#34-communications-interfaces)
+- [4. System Features](#4-system-features)
+  - [4.1 User Registration and Authentication](#41-user-registration-and-authentication)
+  - [4.2 Document Uploading System](#42-document-uploading-system)
+  - [4.3 Document Summarization](#43-document-summarization)
+  - [4.4 AI-powered Note Generation](#44-ai-powered-note-generation)
+  - [4.5 Flash Card Generation](#45-flash-card-generation)
+  - [4.6 Quiz Generation](#46-quiz-generation)
+  - [4.7 Search and Retrieval System](#47-search-and-retrieval-system)
+  - [4.8 ChatBot Assistance](#48-chatbot-assistance)
+  - [4.9 Result and Performance tracking](#49-result-and-performance-tracking)
+  - [4.10 Collaboration Mode](#410-collaboration-mode)
+- [5. Other Nonfunctional Requirements](#5-other-nonfunctional-requirements)
+  - [5.1 Performance Requirements](#51-performance-requirements)
+  - [5.2 Safety Requirements](#52-safety-requirements)
+  - [5.3 Security Requirements](#53-security-requirements)
+  - [5.4 Software Quality Attributes](#54-software-quality-attributes)
+  - [5.5 Business Rules](#55-business-rules)
+- [6. Other Requirements](#6-other-requirements)
+  - [6.1 Data Privacy](#61-data-privacy)
+  - [6.2 Personalization and Adaptive Learning](#62-personalization-and-adaptive-learning)
+  - [6.3 Analytics and Reporting](#63-analytics-and-reporting)
+  - [6.4 Content Management](#64-content-management)
+  - [6.5 Internationalization (i18n) and Accessibility](#65-internationalization-i18n-and-accessibility)
+- [Appendix A: Glossary](#appendix-a-glossary)
+- [Appendix B: To Be Determined List](#appendix-b-to-be-determined-list)
+- [Appendix C: Analysis Models](#appendix-c-analysis-models)
 
-If you want to propose changes or improvements to the SRS, please:
-1. Clone the repository
-2. Create a branch
-3. Edit the `.doc` file or suggest updates via Pull Requests
-4. Update the Wiki or documentation accordingly
+## Revision History
 
----
+| Name | Date | Reason For Changes | Version |
+|------|------|-------------------|---------|
+|      |      |                   |         |
+|      |      |                   |         |
+|      |      |                   |         |
 
-**End of Page**
