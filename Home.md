@@ -36,7 +36,7 @@
   - [2.5 Design and Implementation Constraints](https://github.com/eeemrann/EduVision/wiki/2.-Overall-Description#25-design-and-implementation-constraints)
   - [2.6 User Documentation](https://github.com/eeemrann/EduVision/wiki/2.-Overall-Description#26-user-documentation)
   - [2.7 Assumptions and Dependencies](https://github.com/eeemrann/EduVision/wiki/2.-Overall-Description#27-assumptions-and-dependencies)
-- [3. External Interface Requirements](#3-external-interface-requirements)
+- [3. External Interface Requirements](https://github.com/eeemrann/EduVision/wiki/3.-External-Interface-Requirements)
   - [3.1 User Interfaces](#31-user-interfaces)
   - [3.2 Hardware Interfaces](#32-hardware-interfaces)
   - [3.3 Software Interfaces](#33-software-interfaces)
