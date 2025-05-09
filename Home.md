@@ -24,7 +24,7 @@
 - [Revision History](#revision-history)
 - [1. Introduction](#1-introduction)
   - [1.1 Purpose](https://github.com/eeemrann/EduVision/wiki/1.-Introduction#11-purpose)
-  - [1.2 Document Conventions](#12-document-conventions)
+  - [1.2 Document Conventions](https://github.com/eeemrann/EduVision/wiki/1.-Introduction#15-references)
   - [1.3 Intended Audience and Reading Suggestions](#13-intended-audience-and-reading-suggestions)
   - [1.4 Product Scope](#14-product-scope)
   - [1.5 References](#15-references)
